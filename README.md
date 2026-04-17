@@ -1,2 +1,2 @@
-# ibeahim-s-work
+# ibrahim-s-work
 my first repository
